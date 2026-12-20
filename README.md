@@ -2,6 +2,11 @@
 
 A Python patcher for the US PlayStation 2 release of NBA Live 2004 (`SLUS_207.55`). Build a single arcade ISO for PCSX2 with exaggerated player sizes, high-powered shooting sliders, and bouncy rims and backboards.
 
+## Game images
+
+- [Prebuilt Arcade v8 ISO on Google Drive](https://drive.google.com/file/d/1-PR1h8Kw61KqFM7VpTY8ah4tA9PVB2JH/view?usp=drive_link) — Open the downloaded ISO directly in PCSX2. Skip the build steps.
+- [Original NBA Live 2004 on Vimm’s Lair](https://vimm.net/vault/8893) — US PlayStation 2 listing for the base game. Use the unmodified ISO for the build below.
+
 ## Build and play
 
 Use Python 3.9 or newer and your own original, unmodified USA ISO. The patcher uses the standard library. Allow about 3.3 GiB of free space for each output and another 3.3 GiB for a temporary rebuild.
