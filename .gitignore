@@ -1,0 +1,25 @@
+# Local game files, emulator state and generated builds
+*.iso
+*.ISO
+*.chd
+*.cso
+*.bin
+*.elf
+*.ps2
+*.p2s
+*.pnach
+*.building
+arcade*-settings.json
+/NBA Live 2004 (USA)/
+/build/
+/dist/
+
+# Python and local tools
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env
+.env.*
